@@ -1,0 +1,14 @@
+C:\Users\MAYUKH\Desktop\My Awesome Program\bin\Debug\net9.0\My Awesome Program.exe
+C:\Users\MAYUKH\Desktop\My Awesome Program\bin\Debug\net9.0\My Awesome Program.deps.json
+C:\Users\MAYUKH\Desktop\My Awesome Program\bin\Debug\net9.0\My Awesome Program.runtimeconfig.json
+C:\Users\MAYUKH\Desktop\My Awesome Program\bin\Debug\net9.0\My Awesome Program.dll
+C:\Users\MAYUKH\Desktop\My Awesome Program\bin\Debug\net9.0\My Awesome Program.pdb
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.AssemblyInfoInputs.cache
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.AssemblyInfo.cs
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.csproj.CoreCompileInputs.cache
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.dll
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\refint\My Awesome Program.dll
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.pdb
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\My Awesome Program.genruntimeconfig.cache
+C:\Users\MAYUKH\Desktop\My Awesome Program\obj\Debug\net9.0\ref\My Awesome Program.dll
